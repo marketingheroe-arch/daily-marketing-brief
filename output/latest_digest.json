@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T20:28:55.430622",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T19:45:56.241302",
   "clients": [
     {
       "client": "Alma",
@@ -9,10 +9,17 @@
       "industry_news": [],
       "competitor_news": [
         {
-          "title": "Les Robinson, Former NC State Coach and AD, Dies at 84 - ACC Sports Journal",
+          "title": "NC State mourns Les Robinson, former Wolfpack basketball coach and athletic director, dead at 84 - ACC Sports Journal",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzhNUGZveEtQT2FGX0Vqb2J0aUtpZTdIRE9JekhZcmJOaGZCUTZ4NkhDc2xyUHVsbXFENlRDcFRleWQyUjlMSHV1U2lQLVlZU2RPWFJtSkg5NjNOTU94ZlpmYk5TRFItZ0l5aWMyZWpoM0ZpUWd6dm5wYnViY1FXdENaRXFvVzR3Z1FPMnE1YkVTOXc?oc=5",
           "published": "Sat, 12 Dec 2026 11:50:54 GMT",
           "source": "ACC Sports Journal",
+          "competitor": "Athletic Greens"
+        },
+        {
+          "title": "5 Star Nutrition - Sports Supplement Retailer - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94TnZpN0k3THNUTGVzd1BPZTc0VDdsUTVIQU8xU3BVX0dGNERYUGJyWkpxV3VMSjJjTDRjQUFMUmdIMzA4ZktjNVZqNWs?oc=5",
+          "published": "Sun, 13 Dec 2026 09:35:30 GMT",
+          "source": "yespress.io",
           "competitor": "Athletic Greens"
         },
         {
@@ -23,17 +30,17 @@
           "competitor": "Your Super"
         },
         {
-          "title": "COLUMN: Defensive driving can be your super power - The Chatham Voice",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEMzVS13aXlCWktWUUpZMGltMGpUY0FJYjFMLU1yb3Y2cUhRUlpWenZyekJuNGM1aUw5WElhLWpfSEdieEY3VUlzcENUcXBlWDZmb2xqNFV4ZldrZDBPMTEyLU1Cd2tPUjZpVkF3Mlh2VnVIcHZFYjZ4SDFUb2VUcnM2WlR4QWxCS3NOb1V3?oc=5",
-          "published": "Fri, 11 Dec 2026 13:00:52 GMT",
-          "source": "The Chatham Voice",
+          "title": "Saucony Endorphin Elite 3 Review: The Most Underrated Super Shoe? - Marathon Handbook",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlMWNXRDR4YjMtWXRySmFqQjJFY05iUWhvbTVvaE1tclo1Z0w2UmVFRlk0bjBMeEJNWVViVFd6am5JTkJDVkViR0ZNOXE2MnYzWGVYLV95dWl3UnVQWjc1TllqMDN4em5VWHY0NWM3SQ?oc=5",
+          "published": "Sun, 13 Dec 2026 06:16:55 GMT",
+          "source": "Marathon Handbook",
           "competitor": "Your Super"
         },
         {
-          "title": "'Bam' defends team after Inoue super-bout collapse: Your daily boxing news round-up - DAZN",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1owNXFPU1BoMUt0WmZGSzA3WFpNTmc4R2ZhZG9xck9WTmRfY01Ka2tBZUVzQW5fWFdlSUpXSEZ1bTVSQlhxQ2N2aDNYOHdOSUM1ZmZjeWR6QXd1RllXWGM2Z0l1YU1VRWVDZS1Bd2pzd2owcHJyaExXUUR0RVdhbGpWYnlWYmQ3VU0ybmoxX3hPXzlHT1ZUaHdoMUZNM0FCWERLU013WUgyTmdMZmc?oc=5",
-          "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-          "source": "DAZN",
+          "title": "Dalipi scores twice as Vaduz win, Schaffran shines with top save - 懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fV2k2Tm5wOWk5UDJYWndNMDYxdDBMMzJELURtakpYZGdUb3RKano4c2JzX3EzbkpJLXhOTldTaVE0eGRKblpxU2RReXpBOFU?oc=5",
+          "published": "Sun, 13 Dec 2026 13:35:00 GMT",
+          "source": "懂球帝",
           "competitor": "Your Super"
         }
       ],
@@ -60,10 +67,17 @@
           "platform": "shopify"
         },
         {
-          "title": "Meta loses court fight against EU ban on targeted advertising - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5",
-          "published": "Wed, 09 Dec 2026 16:49:23 GMT",
-          "source": "Reuters",
+          "title": "Meta Loses EU Court Fight Over Facebook, Instagram Ad Data - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzN1WjNGOUh3Rko0M1VLVG52R3ZCWExYNjNnTEJMeHFYYmh2R21ZeFB3NmFGSkFFSXdqRXNQZkx2TU5qRmE5WWJ4NlhaWlBjV3NQQlEzaGZOd0lvazNPTnFYZVNDVUl5RVhCRHN2UmlxWlJabGlZRVdFMWN6Qm9BSEJ4dlpIZ0pXYTJLcnVOXzNyNlJ1YTMwYk5hTHFyZl9HR2pMcmlUVzc3TDM0?oc=5",
+          "published": "Wed, 09 Dec 2026 12:33:13 GMT",
+          "source": "Bloomberg.com",
+          "platform": "meta_ads"
+        },
+        {
+          "title": "EU judges back emergency action over how Meta used personal data for ads on Facebook and Instagram - EUobserver",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORS1DbmVIMFlBQTJPczAxOHp0YUR6Q01od3pxX2NPTTRMYzVXODNXT1RINWpfUGNFcTNKWWs0cVFYXzAxaUNERnAyd215YkhPd0VWeXBkUVA0UnRmZjZCN3pmWkFYTDNnWFZTUlE5bUdOLWotLWlvX3B0a0xwR0tObWRTalhoVFNwQmdYUVZRQnhqaGlnTkhScVdndGNIWnBkLWJ2cE11Q1RrbWszT1Q3MHhOLWxSWWtjNy1sUU1Qbjh1bVRUZUY4VA?oc=5",
+          "published": "Wed, 09 Dec 2026 14:07:46 GMT",
+          "source": "EUobserver",
           "platform": "meta_ads"
         },
         {
@@ -74,13 +88,6 @@
           "platform": "meta_ads"
         },
         {
-          "title": "Meta Loses EU Court Fight Over Facebook, Instagram Ad Data - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzN1WjNGOUh3Rko0M1VLVG52R3ZCWExYNjNnTEJMeHFYYmh2R21ZeFB3NmFGSkFFSXdqRXNQZkx2TU5qRmE5WWJ4NlhaWlBjV3NQQlEzaGZOd0lvazNPTnFYZVNDVUl5RVhCRHN2UmlxWlJabGlZRVdFMWN6Qm9BSEJ4dlpIZ0pXYTJLcnVOXzNyNlJ1YTMwYk5hTHFyZl9HR2pMcmlUVzc3TDM0?oc=5",
-          "published": "Wed, 09 Dec 2026 12:33:13 GMT",
-          "source": "Bloomberg.com",
-          "platform": "meta_ads"
-        },
-        {
           "title": "AI Max: Supercharge Search Ads with Advanced Target & Creative - Accelerate with Google UK - Google Business Profile",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZktWVkFnS1FSMXJIX0hqODRHMXVWVlZwVG5XRW1hblJsd1lRdzZnNmZhUG9NbjBuQWRKSTI2Zjlxd09neWZUVXFmVHROaUJ5YXpkRDl0WllWMjc3bFR4UUtDb2haX1l0bzFuUnFNWWJ1TXhwYzNQaXR6Y2lCdm0zSEU2V2M0YUp2QWdqYUY2aXA2aXllNFFNWWxESGNXUWlkX0IyTzdETFJaTENxb2c?oc=5",
           "published": "Fri, 11 Dec 2026 23:17:50 GMT",
@@ -88,17 +95,17 @@
           "platform": "google_ads"
         },
         {
-          "title": "Google Now Lets US Shoppers Buy Inside YouTube Ads on 2 Screens - DesignRush",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqdWE3RUZucHdDVk8xcmxjQjhWb29NTHBqQmtfSkJZTkNoSXJqbndYVlJHZGxXVVZDWUFOZDA4QWhCaXdpaFNQNl9vanNESVpPUzlrUGhzYU1zWFZfWDQySVdYcWRQNGo1cmZxLTEySU5QdDJQTl91WA?oc=5",
-          "published": "Sat, 12 Dec 2026 16:00:03 GMT",
-          "source": "DesignRush",
+          "title": "Google Shopping Ads Stop in Italy by 16 December: What Sellers Should Do Now - Digital Boom",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMGhqY1BaX2ZsQjY1Sk9SZDQyeE1xVnQ3cHNkOGRzZjdsVlhKOG9ZZXQwLW1xNGNYQXE0WTJSWDM2UVUxbHJ6cVZzMUJYemJ6NkpjTDlQeEZiRzBiV3dMMkhyZ0VfRFhxSk5Rc1MtZGw3dmFVeVhV?oc=5",
+          "published": "Sun, 13 Dec 2026 19:21:38 GMT",
+          "source": "Digital Boom",
           "platform": "google_ads"
         },
         {
-          "title": "Google's Demand Gen year in review: ten tools, no figures - PPC Land",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWmYtMWdRUFl0dGRmNGppUHB2RjRIWks5TzczNTBtZkZWSjR4ODItUXAyajZKUV9yZGYtNDUxWE1PLTRUNy1NdVpGZGtTVnNubVVOdzNfdkRQUjl6aDM2U0xvclBKczJZZ1lRZFdTYWtfdVNEOXpaWVFpb1Y?oc=5",
-          "published": "Sat, 12 Dec 2026 09:56:53 GMT",
-          "source": "PPC Land",
+          "title": "Google Ads AI Max: What to watch as the rollout expands - Search Engine Land",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVpnNE41M2lHajZFNmN4QjJEQ0k4UXc2bXd2RDNCd1hhVkdrdjFvTjB6VnpKNTQxRUtoZmFFdWI0OUtKMEQ3d0FJZDBCU3M1cXFlLVJ3V1RNbTVWVzdrUzMxZW1HekpLbnJ0aEZIbVA5S2tWRURuUXJnalJlQWlzbw?oc=5",
+          "published": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "source": "Search Engine Land",
           "platform": "google_ads"
         }
       ],
@@ -110,60 +117,25 @@
       "market": "Global",
       "industry_news": [
         {
-          "title": "Save $300 on this MacBook Air just in time for the holidays - NBC News",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHduenNXZ3JzejZSel9vSi1KNzB1aDhlSjlPYVNWVjFEV0dfQzZ1dDBvanMyaFlaOXQ4b3dxLV9LdlVUWHZSdWdMT2I4SXgxYVljSzdONjVpdVhldDM1RmVuUmJybnNXOXR6WjJjUENLVGRjSzZ6MlNYQkVXVzEzTHlXbnI?oc=5",
-          "published": "Sat, 12 Dec 2026 12:00:00 GMT",
-          "source": "NBC News",
+          "title": "Local coffee shop opens new location, adding to Union Plaza area - KVIA",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOGFjaGE5OTBYOUdQSWRiclhScklKOXpSV3N6dTJtT0REWnBWYXNYdE16dndNcWNSMkdyWlRObkRYeXJCX180ZkNkaWRKOGZBMXlfckpNWEVueTZTN01FT2JOOU9vV2pVSm9YVmNVanJ2VldZR0FBRlByT0N4SWNQQUEzUE52S09tYWdxMFVoN2VrdTZqTGYtRElLbDctXzR5QUdwVFNyMkFfZTJuRzA4aURnNG9IVldI?oc=5",
+          "published": "Sat, 12 Dec 2026 21:47:48 GMT",
+          "source": "KVIA",
           "keyword": "specialty coffee technology"
         },
         {
-          "title": "The best Christmas gift ideas for 2026 that everyone on your holiday list will love to receive, picked by a gifting editor - Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSU1xYXFjVzQ1eWRiWURHZW1EX21hR0ptV3lSdlhIOGVkVDZTaEpUVjZ6SWV5T2V1MUJiN1ZTY0RuaFBtcXNwdUVQbFNiNlM0NmtOZVRMaHBpeFNDZ0hhSDBMUGd2TGJpdGpveTM3a2xEV3JZa2w1R3hHZDdhbHNsaHA1Rk5CX3RmY0trOThxVTloU240VGhTcnZNZkJ0SWVEOF9Cb25pSnR6NDlaQWxNeEhZcC1tbHBzMVJGR3o3UGxWeEgyamtWcU9XTngzR1MwWlU4RDFGZzVQTzN3SlVnbjZpYmtOdWZTNE5ibERXcW5KbmczV0xqMHpaVmozQzJWMjBFelBBWmhVNXN1MTByVXV3WDJtTFVJc1g4?oc=5",
-          "published": "Fri, 11 Dec 2026 16:48:05 GMT",
-          "source": "Yahoo",
-          "keyword": "specialty coffee technology"
-        },
-        {
-          "title": "Best Buy Nominates Starbucks CTO to Its Board - StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjJPMDVQaGhjeWYxSXhKN1hENWpKTVJFWUxmdmFoNDVHTzJNZzZTV2xvalZVT3JEVy1TSV8ta1AwSHVvUUNSdWlpRWNva3UwQmdVT3J3bXU2LU00RGM0SF83MmJfcGEzUEVlN1VySWxBRkYwQm5lTFJXMnlWSzJQN2N0dW9RZ09vbzlKY2ozNV81N1pXSE1nbVRYSC13Z09CSjl1Nw?oc=5",
-          "published": "Fri, 11 Dec 2026 21:10:00 GMT",
-          "source": "StockTitan",
-          "keyword": "specialty coffee technology"
-        },
-        {
-          "title": "Supply chain flexibility - Wholesale Manager",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yZjY4RWpYN29ZblBBemlrLXd2VE05Vzd3OElYY1pQWWMxOHJyamxJQlppUms2QXBGcm54TUVVQTdPODRfLUlWUGVXbkhhY0pxSllVZmRvZlRIUHBKTUZ0SzQtcGNua00?oc=5",
-          "published": "Sat, 12 Dec 2026 08:46:10 GMT",
-          "source": "Wholesale Manager",
-          "keyword": "coffee supply chain digital"
-        },
-        {
-          "title": "Costco: 3 Key Takeaways for Long-Term Investors - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQODFXQ2U0X1hJbzNIZ2FRWVdQYy1ua3hpdkpsRXFBMW9NeExsaXd6LXdrbG8xZWh0MWNZZGZIVmZzejdkUlB1d1h3TmxHa2FOY0tsYnY4TjhXNktoQlAyVXpQeWJ5TVNLdktNMktrdWVtaUxteS1hTWZrX3VsbGNZTEtOVFZRUmw5U0NLbFdaUEZsb1Q2QmlES3NDVHRWellsa3FBU1dMUnl3MHpXLWNhdVJzUXkwckNEZEIyb1EtM001NFE?oc=5",
-          "published": "Fri, 11 Dec 2026 16:33:45 GMT",
-          "source": "The Globe and Mail",
-          "keyword": "coffee supply chain digital"
-        },
-        {
-          "title": "Best Buy Nominates Anand Varadarajan to Board of Directors - Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVhOZml3Q3pXRk1BOXBxZ2IzMWlBUFV6b2NjbkhxQlF4YjhFSTNTRkR2S2pxVi1DcE92U1ZFRTRxRWtDSjMzOUhxaTllN002REVlMUNVT2FzUTF5NVI0V2hoWkZpN25SdjZNcFU1WVpfekxtUmFSaXNpNnZZbi1iTzRFTy1GV041UGVFbGFRZUVBNmxEdDUzWHdQVXhTeGtGWlk3dG5lNzlBcjh1aEpVbkNseDJxQQ?oc=5",
-          "published": "Fri, 11 Dec 2026 21:10:00 GMT",
-          "source": "Business Wire",
+          "title": "The New Geopolitics of Industrial Power: Energy Security - Defence Manufacturing - Strategic Infrastructure and Technological Sovereignty across Europe - Africa and the Middle East - debuglies.com",
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWkRyT3V6UmQ4cjdLVldZd1lsSVlaUjJRTmo3c1E5eGp0WmVuT1VCcjVWZnVRbzRSVVZvM2szeHhvVHF6RnRld0NvVldlSGhkNGx4ZWM3WkJCQnVDSXRuVklia2JlUjk5TnoyeEZ1TVBWczBWZTd0YXVLRUxwLUJzc2RrckZDR2kzOWY2SDJUM3dRSjJDQzhrOW92M2R3NlJqS0RfcXJQYm9Zd0tXa1RYMzdfYklNWHpRS0ppUWJmWWk2YTNXRWMwV0cwWFpQazhlZklFMEJnX3dEQmZFQ3JwendEQjNpQW5XendMemlHVUd2bUVxWnRaanFjUEwtUHpKdWQ3ZWJhb0lwZ1dHQll0STdiel9iS0d6NWl2ZzBycmgyUXo3RnVLRHF4RXdHM0VJ?oc=5",
+          "published": "Sun, 13 Dec 2026 19:38:58 GMT",
+          "source": "debuglies.com",
           "keyword": "coffee supply chain digital"
         }
       ],
       "competitor_news": [
         {
-          "title": "Ikirango Ndangahantu; uburyo bushya NAEB igiye gukoresha mu kugeza ikawa y’u Rwanda ku masoko yihariye | IGIHE - Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Tak5vclAxSEFuU0lCdlh6U24xMVZCcG5oVHVwWTc3NjFkM2lscXVFUW92QVNaUWpmM293?oc=5",
-          "published": "Fri, 11 Dec 2026 19:35:52 GMT",
-          "source": "Howl.Link",
-          "competitor": "Ikawa"
-        },
-        {
-          "title": "Micho watoje Amavubi akurikiranyweho ihohotera rishingiye ku gitsina - IGIHE",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkZyc0NMZ3JIcHFLWmVlMzVVbld0dHMzY0Jjck5UWWM2NVFLSWtzVXkxazhyQ1hvRE9Ja29xMS1ad3FaRzdFR05HUEhWby1mRTlnYnUySmJQY1ZLRTlITEVvcWNIOWNvNXRzRVVrQ2FqZGNHblR6T244MEdwOVZNZnUzc2Z6YlplMWdfcmpsaFhVUHdnRFBURngxTy1BR1JGdS1lQWdn?oc=5",
-          "published": "Thu, 10 Dec 2026 23:38:13 GMT",
+          "title": "Igikombe cy’ikawa cyavuyemo ishoramari rya miliyoni zisaga 400 Frw: Inkuru ya Bashana - IGIHE",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdWpIVUpjMF92bU5BUnJ2VThmelV1T0NiZmZkOUstellqVDVENVJDMzNBYkRxdkdoM1pMOWJzVzJ3ZnhBTHY0SjRuWTByTmJ1ak5xaHVkdC1WSXBlOGNzU1k0Y3pMOUljejhUekljTTFZV3lVWUNYR05uUDJTMmFnc1NiUGw5dXpmYllRN05sOFg1Z1ZRYnhhTE00NWwyR241Tm1fSFpvMzNiM1VBWnFWNlRnZFFTdVJJMzBJdg?oc=5",
+          "published": "Sun, 13 Dec 2026 12:58:55 GMT",
           "source": "IGIHE",
           "competitor": "Ikawa"
         }
@@ -177,17 +149,17 @@
           "platform": "google_ads"
         },
         {
-          "title": "Google Now Lets US Shoppers Buy Inside YouTube Ads on 2 Screens - DesignRush",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqdWE3RUZucHdDVk8xcmxjQjhWb29NTHBqQmtfSkJZTkNoSXJqbndYVlJHZGxXVVZDWUFOZDA4QWhCaXdpaFNQNl9vanNESVpPUzlrUGhzYU1zWFZfWDQySVdYcWRQNGo1cmZxLTEySU5QdDJQTl91WA?oc=5",
-          "published": "Sat, 12 Dec 2026 16:00:03 GMT",
-          "source": "DesignRush",
+          "title": "Google Shopping Ads Stop in Italy by 16 December: What Sellers Should Do Now - Digital Boom",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMGhqY1BaX2ZsQjY1Sk9SZDQyeE1xVnQ3cHNkOGRzZjdsVlhKOG9ZZXQwLW1xNGNYQXE0WTJSWDM2UVUxbHJ6cVZzMUJYemJ6NkpjTDlQeEZiRzBiV3dMMkhyZ0VfRFhxSk5Rc1MtZGw3dmFVeVhV?oc=5",
+          "published": "Sun, 13 Dec 2026 19:21:38 GMT",
+          "source": "Digital Boom",
           "platform": "google_ads"
         },
         {
-          "title": "Google's Demand Gen year in review: ten tools, no figures - PPC Land",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWmYtMWdRUFl0dGRmNGppUHB2RjRIWks5TzczNTBtZkZWSjR4ODItUXAyajZKUV9yZGYtNDUxWE1PLTRUNy1NdVpGZGtTVnNubVVOdzNfdkRQUjl6aDM2U0xvclBKczJZZ1lRZFdTYWtfdVNEOXpaWVFpb1Y?oc=5",
-          "published": "Sat, 12 Dec 2026 09:56:53 GMT",
-          "source": "PPC Land",
+          "title": "Google Ads AI Max: What to watch as the rollout expands - Search Engine Land",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVpnNE41M2lHajZFNmN4QjJEQ0k4UXc2bXd2RDNCd1hhVkdrdjFvTjB6VnpKNTQxRUtoZmFFdWI0OUtKMEQ3d0FJZDBCU3M1cXFlLVJ3V1RNbTVWVzdrUzMxZW1HekpLbnJ0aEZIbVA5S2tWRURuUXJnalJlQWlzbw?oc=5",
+          "published": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "source": "Search Engine Land",
           "platform": "google_ads"
         }
       ],
@@ -199,68 +171,68 @@
       "market": "US & Canada",
       "industry_news": [
         {
-          "title": "Total Spectrum Cuts Ribbon at Grand Rapids ABA Center - Breaking News ABA",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sclFOTUNNc2taYjJPa3JONmMxbVFzR1BXRTVyYW5weDdrbnpXcXRwVlR3Wkh0cV9Xd2xwT3gzWXh6dGZvMnpCWU1iT3U0dkpFZFZyRDBVMFJDY2haTThFYmdrSE11TW4zQm5CbmZjZllpcTVxLTJJRmtsdTh5Vms?oc=5",
-          "published": "Fri, 11 Dec 2026 20:30:00 GMT",
+          "title": "Robin McLeod, NSAP CEO: Uniting the Autism Field - Breaking News ABA",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnoyVmJPUWhQc1ZwV05maXZsMWJXOFYzOG5Sb3cwNjViOVJseVA4cHgxT1lZcG1qZUVWTEZLa2tzRzFRMnBhZGd5cU10ZlgyYXVPbnNBaHRCcDA3ODZtdmNtVWRDSTFjQkMxZG5VSzNDMmdsRGpQZW9nX3U1RlFLaTB5eUV5VkU?oc=5",
+          "published": "Sat, 12 Dec 2026 20:15:00 GMT",
           "source": "Breaking News ABA",
           "keyword": "fractional CFO service"
         },
         {
-          "title": "Zeni – AI Accounting Platform, Automated Bookkeeping & Cash Flow Forecasting - quasa.io",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSVM0NnZUMDdqRVgwbFVrZXdMN2hHYXh3S1FBYkpST2pQVU9yNU5HSFFPVzVHSEN6emhLMUk0cHctUU14MVFyZzFDbVBVdDdoMnl5enRBV3ZFRXc2MXdxWnBjYmFzQVVuR0xUczR4WExyU2VmX1plRC1MclluZ0tDSkphd2xid1BZcDl0MUpQaTVxbUJ3bkRWZmF3?oc=5",
-          "published": "Fri, 11 Dec 2026 16:36:16 GMT",
-          "source": "quasa.io",
-          "keyword": "fractional CFO service"
+          "title": "YCharts - Investment Research and Proposals - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE11dktPWl9jR011blNsUElrWHpxNFNFYVcxbnhUSnotV0ZGRFEzbUs1RXhtN3VzX0hOSk8yZms0NTM?oc=5",
+          "published": "Sun, 13 Dec 2026 05:11:50 GMT",
+          "source": "yespress.io",
+          "keyword": "financial planning analysis SaaS"
         },
         {
-          "title": "SSTARS Autism Company Paid $12.1 Million by Medi-Cal - Breaking News ABA",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcVV3MlVfZDhPd0hNTFlmTnhLdmVQTGNISEI2NEhNQjhwOUhxVDJJR2JHeFJOblZRZHkwZzJCOENLRS0tQWQ3VGVFZHpza0xKVWRkdTByQkVHdkJXOGJGSC0zT1Bkb254eXBDdTBNbmwyVnJ4T0xSS09IclFfMV9OOXZ3?oc=5",
-          "published": "Fri, 11 Dec 2026 16:30:00 GMT",
-          "source": "Breaking News ABA",
-          "keyword": "fractional CFO service"
+          "title": "Keboola - Enterprise Data Orchestration - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE53Y01wVUx3MWFZYUZmUDl6NmJueVlZWmFqbkVqSHVUZ2RCR0I0aEFtU3NLOGhLWGFwY0FfWnY3UEY?oc=5",
+          "published": "Sat, 12 Dec 2026 21:46:07 GMT",
+          "source": "yespress.io",
+          "keyword": "financial planning analysis SaaS"
         }
       ],
       "competitor_news": [
         {
-          "title": "MOSAIC Price: MOSAIC/USD Live Price Chart, Market Cap & News Today - Coingecko",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3YnZpOUNQeTVaWjVUVTJkRVZCUHFyN1JMdmFTVDBiQzVseXZSc2ZKa2VSZzlaaHhhTVJFMGhIWTdIdkdndDNvYWxPTFhQdG44eDF4cUx3?oc=5",
-          "published": "Sat, 12 Dec 2026 11:56:58 GMT",
-          "source": "Coingecko",
+          "title": "Vatican Media and AF Films expand partnership with ‘Investigating Jesus’ - Vatican News",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHU4WEJETnAxMzdMV0VPcF9iMnU1SnhUSG1rVkNRZ0RCVzhxdmZQQWZBa0k1WHh5bVlsNXdVNzlMcHJyNWZONmJKTm5LTXZCdjVxSk5XbnBoTFR4RGw3czkzZmx6V0d3T2E1M09pZ2xLX3NDZjV2aWcxSTIzX0tmMU5CVklDLW1feVJTYndmUnhtU0w5aG9EV2tyTTJvblRKQWgzMVBKc1dWRUNFMTlSSlFxdFI?oc=5",
+          "published": "Sun, 13 Dec 2026 10:14:49 GMT",
+          "source": "Vatican News",
           "competitor": "Mosaic"
         },
         {
-          "title": "Rare Roman Mosaic Celebrating Wine and Grape Harvesting Discovered in Spain - GreekReporter.com",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOclh1NnozUGpTNWZkQ3Yta1VQUEdLdWVHZHlKUlM5M2licE94MXFHQ0hDc3kwRnhOUS1lQ0hoOG1RekFtOFlXaGxuSzltdnRRdm9uck4xeGN1bEJxNktXZUJ6Q2NkZVRsczZFNkVMRldyRFJwUkw1MkZIMHlmci1WSFo3Rms?oc=5",
-          "published": "Sat, 12 Dec 2026 19:31:46 GMT",
-          "source": "GreekReporter.com",
-          "competitor": "Mosaic"
-        },
-        {
-          "title": "Lexington Two Students Help Create Giant American Flag Mosaic Celebrating Nation’s 250th Birthday - swlexledger",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd2hMVUxvNU84bHNJV1VCdHpDcXlTVGc1c1J4QmdYVnRUdVdXT1QtLXhwWnBuZTFnQlU4c0FCYTlCTjM2TUxzRG9Lc0xMSlUtSEozaTJBem1hVklvVGtRZWs1TVBSa0dHa3R2MnJkeEdRRTE5X1psLXBfMjJRcG5HVm5oa2l6NXI4SDFwRkV1cG9Qc04ybjN6cWN0Y3JLUTJHeWh3TUw4Y0llcW9CZERqeHVmZkx2RFgteVRTbXBtcnhiZGpWV3RzVkNiNEtuN2tpMnpN?oc=5",
-          "published": "Sat, 12 Dec 2026 01:18:42 GMT",
-          "source": "swlexledger",
-          "competitor": "Mosaic"
-        },
-        {
-          "title": "Photos: The Cube’s ‘A Christmas Carol’ - Santa Clarita Valley Signal",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xcThEcGVBZ1Azeng2M2U4QVBQOUVVMElXRDlfbHRNa3JwOXllSmZhOWNzVVhFNkNVYTJNSmQ5czZ4dXA0ckNfVzJKSHNQODU5dDZXYXFzUjBxbV95cjFSeHNCOUxkMmtQUFlmTWgwSDd2NnM?oc=5",
-          "published": "Sat, 12 Dec 2026 19:18:13 GMT",
-          "source": "Santa Clarita Valley Signal",
-          "competitor": "Cube"
-        },
-        {
-          "title": "Cube-Based Assignments Improved Covariate Balance in Simulations - Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNpTXZMTkFVWFJDZ2pVX0tDV3dqcHN4bmlJdWlCWV9rR1F1LXFSbXlkcGU5RUlVUWdGV2JwMHNqNU9OcWtMQms1UUJqWTNqZ2xJVFNuR18ta2UyYnNpcjJYSFJ5a2Vtb3pnNWlOUWZNUkpTaDdIX3ZVeVZFVGNVMjUzVVhoU1FadWduTTAwUkZYcTQ?oc=5",
-          "published": "Sat, 12 Dec 2026 15:23:16 GMT",
+          "title": "Case Report Details Coexisting TP53 Variant and Mosaic Turner Syndrome - Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORFkxS0puTWtLLXlublhYY1gtay04OTE4a0VaT243MFZWZGttenptSU9uWHVNd2RWak4teUZzM0Q2S2Y5bjNNR0Q1SHlza0R6bUNfWGh2TGdLVjFVamJ1azZqanMzai1FYktxVm5xZHFlX2VGNEhOWnh6MGQza295RjlKVEZVZjFHVEFGUmVCNDFCWHAzdEtFV05VMA?oc=5",
+          "published": "Sun, 13 Dec 2026 04:28:45 GMT",
           "source": "Bioengineer.org",
+          "competitor": "Mosaic"
+        },
+        {
+          "title": "A 1,500-Year-Old Church Among Rugged Cliffs May Have Opened for Worship Without Its Intended Mosaic - Arkeonews",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYW13bWNNX2lDTHgxRUZNckpzRGY5QVNTYnlJdWlqbW5PVzVPY0Z6a091UXN0YllxUTBtckFVZjhKQ2Uyb3FZSWM3MUhMdDA3QVRoODVLcEVVbENsY3UtR2d0a1NCREZxNnM1X21nQlJyTUZhdTYtX0F1WlZxQTgyUU1ja2tsdVR1ampSYWM2cnZnVDlrWmNnc0VlMnZqR3RBN0pvWHJJVThteGtKeTE5RTRnWXRRZ0Y0VTBkUHZ3?oc=5",
+          "published": "Sun, 13 Dec 2026 18:02:47 GMT",
+          "source": "Arkeonews",
+          "competitor": "Mosaic"
+        },
+        {
+          "title": "Atomic Heart: The Cube reveals first gameplay and opens playtest registration - MonsterVine",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnBKTFZ4OTc4aEZLTzd2Y185M2RoNGp6RDh0OVRIdzQ5dXMzQS1qMlJDWlhneFhlSlNYNGNkWi1oblBFYVcwbWdkWjhXaE5XYkRETUZzQlVUNDJEU3ctcmtDWC0yMzlDVXhfa3VQRS1mbGxUc1RGanA0RXlhRjVNcnNEcXVDSTExVG5BampR?oc=5",
+          "published": "Sun, 13 Dec 2026 06:36:12 GMT",
+          "source": "MonsterVine",
           "competitor": "Cube"
         },
         {
-          "title": "Atomic Heart: The CUBE Confirms Support for the Entire NVIDIA DLSS Suite (Including DLSS 5), Already Visible in the New Trailer Aired at The Game Awards - Wccftech",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN1RkbjBVcmgzTjIwQ1NFeS1PRXVQbklFOV9fa3dCOTA1SlVTZWNzeW4zUnVzV3lQSTVJMGZMZUtWY1g4TWw1dXdRME5JeGdCUF9ZSEczSmhaRkVNY2hEaXpVeFBrTzV2YmJ2THRuVUZlTktRd2w3M0ZmMDVfeW5MQkZpRTdaMXV1Y3fSAY8BQVVfeXFMTTFPZ2NsODRqZzdLR3hfV1k4RkRDRTBGY0JVdHE4OXZhQVVkMnZzZzUteUxzTHV3dzRvaTc5SUtORGV6QVdhREx5Q29keEg0OWpQTHRHSGdDOXc2UTFTR3JINHNWUnRZdTVFLW9zN21sN2E1bXdBYWw0YVllUkh1RUF4THlDZ2dZVGNscnoyOVE?oc=5",
-          "published": "Sat, 12 Dec 2026 13:00:00 GMT",
-          "source": "Wccftech",
+          "title": "Somnium Space CUBEs to Release Somnium Physics in December - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd0s0UTNMdDBBdlFGMEU0dzQ3MTR5WGZNdzlEaG9UbEpYZldXZmdCQ2ZoSW4tX051cWNPdzRJQ2owX0tMQkhZaEFIdExJcjlvZlNtQVVDMGNPUzZOU2p5eXFSbE9ZaFFRenI5M1R1b19oczQtZlRoNHZPMnZPSHNDZW1VNFUtbFhBSmdYSVRHRUZUWnFyX25aQlYwSVZkNWcxN0RuMFRSdW81MEVTVTlGOXJmZDRnYmc?oc=5",
+          "published": "Sun, 13 Dec 2026 06:09:00 GMT",
+          "source": "TradingView",
+          "competitor": "Cube"
+        },
+        {
+          "title": "Atomic Heart: The CUBE - Shifting World and DLSS 5 - KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU20tNmR6TjZMZ2NoN1ItT05hTjBfeTJsS09Ub19EZGF1dXJHUU9BSzNSUVlSOFIyZVRRcDJ2Tk4yRDRVcWExcGE3RjIzakhaMEt3Qi1KX1JsalNmU2dGejF0Q1M1XzRKbnVxUm9lanYycWpmSFJoRkdCcGx2RnhYeTl3dTdIQjEzekM3MHQ0RDJDc0I0ZnNNdFdBU2k1Q0MtUGtTSnk5VHpUSElEby1VTUNibWFWOGd0NThyVlJB?oc=5",
+          "published": "Sun, 13 Dec 2026 08:12:15 GMT",
+          "source": "KarloBag.eu",
           "competitor": "Cube"
         }
       ],
@@ -273,31 +245,31 @@
           "platform": "google_ads"
         },
         {
-          "title": "Google Now Lets US Shoppers Buy Inside YouTube Ads on 2 Screens - DesignRush",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqdWE3RUZucHdDVk8xcmxjQjhWb29NTHBqQmtfSkJZTkNoSXJqbndYVlJHZGxXVVZDWUFOZDA4QWhCaXdpaFNQNl9vanNESVpPUzlrUGhzYU1zWFZfWDQySVdYcWRQNGo1cmZxLTEySU5QdDJQTl91WA?oc=5",
-          "published": "Sat, 12 Dec 2026 16:00:03 GMT",
-          "source": "DesignRush",
+          "title": "Google Shopping Ads Stop in Italy by 16 December: What Sellers Should Do Now - Digital Boom",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HMGhqY1BaX2ZsQjY1Sk9SZDQyeE1xVnQ3cHNkOGRzZjdsVlhKOG9ZZXQwLW1xNGNYQXE0WTJSWDM2UVUxbHJ6cVZzMUJYemJ6NkpjTDlQeEZiRzBiV3dMMkhyZ0VfRFhxSk5Rc1MtZGw3dmFVeVhV?oc=5",
+          "published": "Sun, 13 Dec 2026 19:21:38 GMT",
+          "source": "Digital Boom",
           "platform": "google_ads"
         },
         {
-          "title": "Google's Demand Gen year in review: ten tools, no figures - PPC Land",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNWmYtMWdRUFl0dGRmNGppUHB2RjRIWks5TzczNTBtZkZWSjR4ODItUXAyajZKUV9yZGYtNDUxWE1PLTRUNy1NdVpGZGtTVnNubVVOdzNfdkRQUjl6aDM2U0xvclBKczJZZ1lRZFdTYWtfdVNEOXpaWVFpb1Y?oc=5",
-          "published": "Sat, 12 Dec 2026 09:56:53 GMT",
-          "source": "PPC Land",
+          "title": "Google Ads AI Max: What to watch as the rollout expands - Search Engine Land",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVpnNE41M2lHajZFNmN4QjJEQ0k4UXc2bXd2RDNCd1hhVkdrdjFvTjB6VnpKNTQxRUtoZmFFdWI0OUtKMEQ3d0FJZDBCU3M1cXFlLVJ3V1RNbTVWVzdrUzMxZW1HekpLbnJ0aEZIbVA5S2tWRURuUXJnalJlQWlzbw?oc=5",
+          "published": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "source": "Search Engine Land",
           "platform": "google_ads"
-        },
-        {
-          "title": "HubSpot’s Returning Founder Plans AI and Pricing Overhaul After Admitting Company Fell Behind - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbmlHdTYtYnIyZ1ZtOVlxMkNJek5ob0xnZ2huajBGeDF1RzF1cHV3TWY1ZENTbzBVdVdZcUJ2TzdvNUJVaWxBaUcwN2tMR3Q0b1NzdHd2OVRwWU01MjBOYWZxUG80VFQtSGNxc1RNTERuMGw2b0c1T0dGZmdIWWFfTzFyX21GQy14MUtaYXJSaWxwTjZFNkVRdkF0Zk9RRk5VNGVpM2ZULUN6bG4tZFFiRXVwTldNNmJSWlFQeWpEeV9pbDJuUnRNVUpBLW9XOE9JZ0VGaVRoRlB2OWVOUkJkeGNseU1xNjdXRHc?oc=5",
-          "published": "Sat, 12 Dec 2026 09:12:06 GMT",
-          "source": "TradingView",
-          "platform": "hubspot"
         },
         {
           "title": "HubSpot CRM Review: Features, Pros & Cons - TechRepublic",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUEZGbmtZc1d4MmdVeE9sT0hmRmJhOFpxeDhRUHBQdnpKaUlBOE1STmVDRmV6U3RUYVNVTFg3UHJhSTJhenBGaEZoWDhPZFdzTWZPUndkbDlLV3d0OXhrdHNn?oc=5",
           "published": "Thu, 26 Nov 2026 08:00:00 GMT",
           "source": "TechRepublic",
+          "platform": "hubspot"
+        },
+        {
+          "title": "HubSpot’s Returning Founder Plans AI and Pricing Overhaul After Admitting Company Fell Behind - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbmlHdTYtYnIyZ1ZtOVlxMkNJek5ob0xnZ2huajBGeDF1RzF1cHV3TWY1ZENTbzBVdVdZcUJ2TzdvNUJVaWxBaUcwN2tMR3Q0b1NzdHd2OVRwWU01MjBOYWZxUG80VFQtSGNxc1RNTERuMGw2b0c1T0dGZmdIWWFfTzFyX21GQy14MUtaYXJSaWxwTjZFNkVRdkF0Zk9RRk5VNGVpM2ZULUN6bG4tZFFiRXVwTldNNmJSWlFQeWpEeV9pbDJuUnRNVUpBLW9XOE9JZ0VGaVRoRlB2OWVOUkJkeGNseU1xNjdXRHc?oc=5",
+          "published": "Sat, 12 Dec 2026 09:12:06 GMT",
+          "source": "TradingView",
           "platform": "hubspot"
         },
         {
@@ -316,35 +288,35 @@
       "market": "US & Canada",
       "industry_news": [
         {
-          "title": "Our mission is to introduce extraordinary global F&B products to India's fine-dining scene: Nadia Sood of Be.. - ETHospitalityWorld",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQbldfcU9wMkxmQ0xKQzVLeDNNdEYtM05lVnNTWmwtNUN3dFNMV3VGQ0p4MXRoX1pfM1BZOGM3UkV0bFNOemNGaVAwcW12SU8yUkNzSlNxUENFaTM1YjBsdFdvVF9QWEE1aEh6RldhRE9hOGltZVlGLUFINTZraUtOUkhlOE5IZXVJMXpWQVBWcC1zY0tpb3lONmZUWVMzdC1zd0lSSlBFUUM2RUJvUlFpM1JEekZZcmhJdlNvNFN1ZzhJdkhVbzVmdV9aR05ZRlcxWmpwSzc2Q3AwVU5HVDZxUEI2MlFVOTRMOG5zTHV0cUZfemNjMzVaVWExYW9LVW1vVVB1dlBQX0FKd1ktSjhkZjhBQ00waDZ4NWNVUlk5dWM1ZHJpZ2hVNjliejVuZEI0TVRCUXFvR1ZTemwtcXdlX9IBwAJBVV95cUxQbldfcU9wMkxmQ0xKQzVLeDNNdEYtM05lVnNTWmwtNUN3dFNMV3VGQ0p4MXRoX1pfM1BZOGM3UkV0bFNOemNGaVAwcW12SU8yUkNzSlNxUENFaTM1YjBsdFdvVF9QWEE1aEh6RldhRE9hOGltZVlGLUFINTZraUtOUkhlOE5IZXVJMXpWQVBWcC1zY0tpb3lONmZUWVMzdC1zd0lSSlBFUUM2RUJvUlFpM1JEekZZcmhJdlNvNFN1ZzhJdkhVbzVmdV9aR05ZRlcxWmpwSzc2Q3AwVU5HVDZxUEI2MlFVOTRMOG5zTHV0cUZfemNjMzVaVWExYW9LVW1vVVB1dlBQX0FKd1ktSjhkZjhBQ00waDZ4NWNVUlk5dWM1ZHJpZ2hVNjliejVuZEI0TVRCUXFvR1ZTemwtcXdlXw?oc=5",
-          "published": "Sat, 12 Dec 2026 10:30:00 GMT",
-          "source": "ETHospitalityWorld",
-          "keyword": "premium tea market trends"
-        },
-        {
-          "title": "Single Origin Cold Brew Coffee Market To 2035: Premiumization and Traceability Drive Growth - News and Statistics - IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFhmTi0tSkNVZmduMXhUR0RqVFZQX3VKdDZTNFlSajMyWkRUbzgtdTVVbDk5X0ttQjBtU2RkNnNNT2ZHX0JyZDZqdjRDVFZtRF9wQVBZWlhKS3g4RnYtNVAzdGhmOVJyM1p2ZnlCbjhOaWdkdlNMb1ozU2M2emFqX1lvSl85NkVMQnQxUC05cTNJRm9JZUJNdUZDVWpESXVURTJtUGpxSDNnVTJfbG1NUzRnUFhrZ1k0NTE3a1ByNlpwVkVKVlRtbWZSZTgyTzFUR1E?oc=5",
-          "published": "Fri, 11 Dec 2026 17:21:07 GMT",
+          "title": "Weight Loss Supplements Market Forecast to 2035: Premiumization and Clinical Claims Drive Value Growth - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTEJfVXAzUk5QdXJyMzlhTEwyRFQyTHBWZ25wSUpnRVdKLTdiY0dMMk53YXpDbFNFU05wY003WHhHZlJNNnpnZlJnaE1EV2VROW5zMm1iUEpSRVdKeE5kRnJMbE81ZHVjOG9lT29OVkpTeW42elR1azdpV09NV1N2b2piM3lieTR3Vm9VcktHY3d5bmVJd25Nb25ZdGRrZmJjcExwZ2F1cWhLc1RyWUhIY1FUMnh2VEk4LXZIa2I4Um1KY0MzSFhHdkFMdw?oc=5",
+          "published": "Sat, 12 Dec 2026 22:21:06 GMT",
           "source": "IndexBox",
           "keyword": "premium tea market trends"
         },
         {
-          "title": "Citrus Creatine Pouches: Spark Protein Adds Pomelo Oolong To Its Gravitine Micronized… - Trend Hunter",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBETUVxN2swbmxQelN0Rnc0SWJORjVOVEpvTmtNYS1fY0NXczVJYXM3NmhUazhJdi1QTk5keGZLN1FWbXRlSkdzXzhQcUpGY2VIR3FiUmExM19PMVc2cHpxYWl4RFVSVGpLOHc?oc=5",
-          "published": "Sat, 12 Dec 2026 08:38:58 GMT",
-          "source": "Trend Hunter",
+          "title": "Reusable Portable Bottle Warmer Market Forecast to 2035, Driven by on-the-Go Infant Feeding and Premiumization - IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUG5YaHlUVDRxeTJNTHJEczRTdm5BWEw1Sjd6aTN1VXBwVDVKOG9WdmU1RmNvNmxMREx3aVlKaFJ6dG1QejloRWhscnJVblVxc3BJWVhqYWliR0tURFZpZWxNWHdOVjZucF93Ylc1M1h6M2RmZ2I0TGpmMUNJTGJ1U1RSdW02Q1o0S1Y1d3hUbzlYTWNBellkbWNxbGZHWUZNYnAxazVEVFdaazQ4dXVGd3BwWklINVJpYl9UTWFudVlDYmFMeERqZk5ZbUx5OTlGT0VaMzhn?oc=5",
+          "published": "Sat, 12 Dec 2026 18:01:08 GMT",
+          "source": "IndexBox",
           "keyword": "premium tea market trends"
         },
         {
-          "title": "Opening up opportunities for highland products through two-way trade. - Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2xzZ3J4YWdEVk5jQURzM0twQlNPc0VkcUxDenNEd3lIbUhVc3JtWWYwcGtOUjVTUDd3dEV3WXZFVmZTMk56TnJtZ3hSSWR0cGlnWWFZTVpTaV83TzhpQmVheGs0SkJ3MnFpczQ5ZzBXSW1vb05kbTczamJ2M01tdHdTeFdvZW0t?oc=5",
-          "published": "Sat, 12 Dec 2026 12:15:21 GMT",
-          "source": "Vietnam.vn",
-          "keyword": "specialty tea industry"
+          "title": "ITC's Dark Fantasy looks beyond metros to fuel growth, as premium biscuit demand rises - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmE5cS1icERSUEdnM2NuZEZtWGdkLTFKdk1ZT2ZWYjNwc21xVUZkMmhFaERucVZmcUhyV0ZDU0ZQendnNEt6TGNqeGtrclZBUUlJYlZxNkxQejlPYndpNmx3M3hvWVlFOUZtTVpJTl9qNFVXaXF5S3BvNXFLZnZSemctX19jQjlVSWZBQkZYSHc0V1RyQVNrMlJUOGFNS2Zuenp1OGJZdkg2MnpURWtleU1fa01PbnRnZUZZUzh2bFl0ZEVGdXg0S3B4bV8weTU1bmNmZ3J5ZXJsTlVlN1lUX3pYYkhhSjRVSHhyaWlOY1BzaWwwZ1U1SFdB0gH_AUFVX3lxTE5NcmU2U29nd0NwV2RIaVVuUVdURU5MNUZhY1ZwSGg1b09DSWRLaEpHWVJ4YmZZVElvTnljY3Q3WVR4MUdwWUZtVTJ4NGtBUGJKVmJMZUNwT0NTSHFrTmlzd0h0WmNnWjVyRS1tTzFhNmU1TEpSNlB4YUtZUU5zYWpUelFrLXlMdy00RGc3RHVWVXZHQS1hd0FnU1JPc3ptcHI2NmdhOG94OW5WRjZidVJHanREX3lSQmI4MzdvQlp3ZzZCOGFKaFYzY05TVXc1SmYxYTFBR2NiWlZEQTFCSjNqWjh5dUlsOTU1c2JiNGFEZkJpLTRXaXAtdFFhc3kyNA?oc=5",
+          "published": "Sun, 13 Dec 2026 05:53:23 GMT",
+          "source": "The Economic Times",
+          "keyword": "premium tea market trends"
         }
       ],
       "competitor_news": [
+        {
+          "title": "Williamsburg Inn: Holiday Tea - Williamsburg Families",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWZ5NVF5VDJ4U1hWcGM1YVZCRW5MMG1ybThZMV9DX2gwdHcxa3ZEVzVkQ3pPRUhlV200RDl5cXBqSmp1aTh0Z3EwdzVvNTNxWDdUN0R5X244ckdMWnpCY3pJNl9XRzNsNV9PTTZJLXNHclVUSldCaUpObFpHUGJsS0ZaNHFqaE9FNGVkaw?oc=5",
+          "published": "Sun, 13 Dec 2026 05:45:43 GMT",
+          "source": "Williamsburg Families",
+          "competitor": "Harney & Sons"
+        },
         {
           "title": "The 8th Annual Capital Region Gives Back - Saratoga Living",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHMDdZQWNHd21QZXN0OEsyRFVCY0szTFJmYWNHc2lLb25YNE91VzBPbHo2d05xNW1GN0pvV3NPeUZkZjZwYWNHaDk1aUpMMXdBQU9EVXBTTHJKYzJ3c2lVbmVRaDVNeXVZcWlrbk5Kek55SFpCcTBV?oc=5",
@@ -353,61 +325,47 @@
           "competitor": "Harney & Sons"
         },
         {
-          "title": "From $5 Hot Cocoa Sets to $25 Salad Servers—I’m Thinking Outside the Bottle of Wine for Host Gifts This Year - Allrecipes",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MVVNzYW1QdEpzYnFzcjFaVy1QZm8yMDdtdS1OclVFUVZOV2FjQ3NqQks4YW9RQWVQUmY5TmJuMW5kaEEtUnpqVHlwTmM0UTZuOGtmZ1dBdHZPQ181eWtJVlZlQlJZUEJsbHJucVo4NHpHajVZSWcw?oc=5",
-          "published": "Fri, 11 Dec 2026 07:30:00 GMT",
-          "source": "Allrecipes",
-          "competitor": "Harney & Sons"
-        },
-        {
           "title": "DAVIDsTEA Inc. (DTEA.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xWnZjUHFqbW1jdHdMeEFFQ2dwSkRsN3FvRHo1aXdxLWllTXhac09YeTdpV0dReE5RNUgyOHU4NVZma2xpRTJpMWtIc0NIVkN4SW5MeQ?oc=5",
-          "published": "Sat, 12 Dec 2026 03:12:04 GMT",
+          "published": "Sat, 12 Dec 2026 07:49:29 GMT",
           "source": "Yahoo! Finance Canada",
           "competitor": "DAVIDs TEA"
         },
         {
-          "title": "DAVIDsTEA Announces Date of Third Quarter Fiscal 2026 Earnings - TMX Newsfile",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNektQVkYtSGpYUGYzaHBXUVRuc0hqNVA3NEVmTTJ5aWpVYmsyZlE2TnVTMzU5STFpZDBvNTU1MENNcHUyb0F6THZlVE50OWstQUdtUXIycnBPd3R4bEZiODlIcldzZXEwbkNXUXVWQnE5dkFZaGNOTC1mZ1dIZ3NjcThUVzc2Q2wwZGw3YWtMbVFkeDFvQ2hWVzZlOWdvNXlLTEl3LV9lWHR5QQ?oc=5",
-          "published": "Fri, 11 Dec 2026 13:30:00 GMT",
-          "source": "TMX Newsfile",
+          "title": "DAVIDsTEA Inc. (DTEAF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56TmRmMmdyRmdKSEZ0UHp5STk5VlRtYVhjeE9JWVRUVVpWX3plVU9KUDI1RFAxZ2Jwa2Y5TnZ5bWU2cngyeGsxY0ZRc2JtajQtT2Yw?oc=5",
+          "published": "Sat, 12 Dec 2026 06:17:35 GMT",
+          "source": "Yahoo! Finance Canada",
           "competitor": "DAVIDs TEA"
         },
         {
-          "title": "DAVIDsTEA to release Q3FY26 earnings on December 15 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXRiT1VrR0I1dmhxMDE4RGx0SVFuTldhWmF2MnNzRTRMcmlqZkNHdkg2V1p3Z1JKOExEUTNnM2tkdVFvR3ZQYkMwaEFRcjJjTFF2bnNYOUNsVVpQMzl4NmdYLTJkOE93ZnBPdjczQ1pfR2ZUb0RYSHVSdFFkZDcweEtXc0kwZ1dCeF9vbW9rNVk3UVNlNjJjazV0SzFMWUUxQmpfbA?oc=5",
-          "published": "Fri, 11 Dec 2026 13:55:37 GMT",
-          "source": "scanx.trade",
-          "competitor": "DAVIDs TEA"
-        },
-        {
-          "title": "What Monica Padman Can’t Live Without - New York Magazine",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeGZHMEtRa0hoYTFvYnpQYjZFQ2k1UXZCMzNFRDQyYllLYkRWaWwtcG9RVXI5N0o1RlR5UW9vRmVPcDNqeWFTYmluRVJLQWg4ZXRfTEVlTndULVV3YXBhSUZ5cnEwZlhPa24xQ0hyb2Z0SEZpUk4zMW9hdjJ5YmRYSE8wRWY?oc=5",
-          "published": "Fri, 11 Dec 2026 14:00:50 GMT",
-          "source": "New York Magazine",
+          "title": "I Tried A $500 Tea Maker To See If It's Worth The Price—Here's The Verdict - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lTENhc25aV0c4Zkt1U0Ixa1dMbG5WN3A1QUVqX05laVpLMzdoR1p1SVpqcHA1M3hMa292bFN3ZDI5UTl3RnZwLVZZUmR0Y0hqSksteGM3RkFQZ0VoN3psTktubVlkekczNjdBVkxRcUlwZ3BhYUE?oc=5",
+          "published": "Sun, 13 Dec 2026 13:00:00 GMT",
+          "source": "AOL.com",
           "competitor": "Rishi Tea"
         },
         {
-          "title": "USDA Miami Shipping Point Vegetables Report - December 11, 2026 - News and Statistics - IndexBox",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWW1wZWJiY2UzQ2lmUDlZbU1Tbm95X21qUjl4VERYS2lUODlXZ3p4QzQweC1IelktVHVQTEFzYWxIaUZmejRIZW5SZVF1M2FzLXFHcUI4OWJReVF4RUdTdWVTQzl1QWY4OFpaTTlxb29jRU5jdWNaUzdhRlRfSHh2SUhMM09yYnpfMEVmOFhuWWJjN1JRSkpEdHFRUUZNVVN3eHAxWXdINUYxeWpUdEkwUXZsMTB6WGlIS3hhRzVSU2RWOV9Dd3c?oc=5",
-          "published": "Fri, 11 Dec 2026 20:30:26 GMT",
-          "source": "IndexBox",
+          "title": "The Best Slow Gift Ideas for Everyone On Your List - https://the-ethos.co/",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwVXUwTkt3UnNkZjRHOEhYam5HTzd0ZmVpaFZDS2xaV3RRcG5qb3FTR0hkdE5QOUhWazRxSzB5TWR0MzV1dDcxbVlob3lVX2VBMjdYXw?oc=5",
+          "published": "Sun, 13 Dec 2026 02:27:00 GMT",
+          "source": "https://the-ethos.co/",
           "competitor": "Rishi Tea"
         }
       ],
       "platform_updates": [
         {
-          "title": "HubSpot’s Returning Founder Plans AI and Pricing Overhaul After Admitting Company Fell Behind - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbmlHdTYtYnIyZ1ZtOVlxMkNJek5ob0xnZ2huajBGeDF1RzF1cHV3TWY1ZENTbzBVdVdZcUJ2TzdvNUJVaWxBaUcwN2tMR3Q0b1NzdHd2OVRwWU01MjBOYWZxUG80VFQtSGNxc1RNTERuMGw2b0c1T0dGZmdIWWFfTzFyX21GQy14MUtaYXJSaWxwTjZFNkVRdkF0Zk9RRk5VNGVpM2ZULUN6bG4tZFFiRXVwTldNNmJSWlFQeWpEeV9pbDJuUnRNVUpBLW9XOE9JZ0VGaVRoRlB2OWVOUkJkeGNseU1xNjdXRHc?oc=5",
-          "published": "Sat, 12 Dec 2026 09:12:06 GMT",
-          "source": "TradingView",
-          "platform": "hubspot"
-        },
-        {
           "title": "HubSpot CRM Review: Features, Pros & Cons - TechRepublic",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhUEZGbmtZc1d4MmdVeE9sT0hmRmJhOFpxeDhRUHBQdnpKaUlBOE1STmVDRmV6U3RUYVNVTFg3UHJhSTJhenBGaEZoWDhPZFdzTWZPUndkbDlLV3d0OXhrdHNn?oc=5",
           "published": "Thu, 26 Nov 2026 08:00:00 GMT",
           "source": "TechRepublic",
+          "platform": "hubspot"
+        },
+        {
+          "title": "HubSpot’s Returning Founder Plans AI and Pricing Overhaul After Admitting Company Fell Behind - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbmlHdTYtYnIyZ1ZtOVlxMkNJek5ob0xnZ2huajBGeDF1RzF1cHV3TWY1ZENTbzBVdVdZcUJ2TzdvNUJVaWxBaUcwN2tMR3Q0b1NzdHd2OVRwWU01MjBOYWZxUG80VFQtSGNxc1RNTERuMGw2b0c1T0dGZmdIWWFfTzFyX21GQy14MUtaYXJSaWxwTjZFNkVRdkF0Zk9RRk5VNGVpM2ZULUN6bG4tZFFiRXVwTldNNmJSWlFQeWpEeV9pbDJuUnRNVUpBLW9XOE9JZ0VGaVRoRlB2OWVOUkJkeGNseU1xNjdXRHc?oc=5",
+          "published": "Sat, 12 Dec 2026 09:12:06 GMT",
+          "source": "TradingView",
           "platform": "hubspot"
         },
         {
