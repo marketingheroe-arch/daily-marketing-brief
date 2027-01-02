@@ -1,0 +1,354 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:59:03.396196",
+  "clients": [
+    {
+      "client": "Alma",
+      "vertical": "Health & Wellness / Suplementos naturales",
+      "market": "Spain",
+      "industry_news": [],
+      "competitor_news": [
+        {
+          "title": "Why Lakers lead Draymond Green's buyout board - Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdDF3TnFEVUtBcWVWY1puZ0lRTkUzS2s0WlZvMGEwWWc4bjFxYV9mRk12UWZhSEFTWjVZXzRhbjc2VWlMWmMzdGZualVHenJmOTVjd0FsOFdYa1QwYi03aTEyM2Iza1loby1XUEZKY1R4WVhyX09ydUVQbllSOG1SVVBGS0g2UExCWWpEYg?oc=5",
+          "published": "Fri, 01 Jan 2027 19:03:00 GMT",
+          "source": "Yahoo Sports",
+          "competitor": "Athletic Greens"
+        },
+        {
+          "title": "Celtics Are Reportedly on Draymond Green’s Short List - Lyndy's Sports Annuals",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRTNHenZDUndtcTd6NVFoWUVlb2dmZlBUUEVzREYzbU5ndUx4QmZQNGxSaFI5bm1iYUVSb3pPSTZzMDl5d0Jlem90bVQ0X1dFbENrS0FHRVpySVBlOURQcVRCb1lkRkxjTVAzOVFybGpXUGJwdUxBS2xyZ1hjUnNuVGJQc2VzZ1FoV2NFV19qUmEwVEFtdktwZ0RSWV8?oc=5",
+          "published": "Fri, 01 Jan 2027 23:17:00 GMT",
+          "source": "Lyndy's Sports Annuals",
+          "competitor": "Athletic Greens"
+        },
+        {
+          "title": "Week 17 Fantasy Football Start ‘Em Picks: Your Fantasy Football Super Bowl Guide - Seattle Seahawks",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdlBzYVNlVU8tWGVRbU95TmxxbWlRYmw4LW5jVnpKVmlGLWFFUjRtUFV1aXVNRHV2ZTN0SklRSXdZU1NmLThfWjJmMm81MjNSTGJnLXBlZTU4clR1UE1ERUVQN2ZYOEstNEJxcEpjZHprS3pjWlBVbHJ4eGlqbzIxNHYzajlScFZYckpuY2w5VTRqM2R1alpGeDJSQ082ZXZIQlp4dkVtT3hid283?oc=5",
+          "published": "Fri, 01 Jan 2027 20:13:49 GMT",
+          "source": "Seattle Seahawks",
+          "competitor": "Your Super"
+        },
+        {
+          "title": "Indian educator known for his 'Super 30' program takes math crusade online - Nikkei Asia",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOE1waTdzMGg1RkRiel91UzdYRGttdjhNeHZEVGVOZ0RONEF6VVBHQ2RUOWVieHphS3p6aXU5Y3BoWXUwWDhmdjlqend5T2d4WUFiQ2RtX0VzWkt1a1MyQkFsVjFwRmVuVXpNOTB6SUJkRTl2ZHNKY2padDBwaTZ4TzdLc2RVZjVYZjI0cHUwdmlseXFnTlhXUWdLZ3U3ZkVEN3BxMng0VlR5dVgwQ3dLalg2S0Z1UQ?oc=5",
+          "published": "Sat, 02 Jan 2027 01:38:00 GMT",
+          "source": "Nikkei Asia",
+          "competitor": "Your Super"
+        },
+        {
+          "title": "Panthers to face their old quarterback when they host Super Bowl champ Seahawks - WBTV",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVh5bTBidC03c21SbW1reVZvWnhNY25iUTNULXVSeWtnWmxFVDRJQW1OdWlHbGdfR1A2R3pIY2dFUi1PUndYaWFLREt0a2Nub3N0WEVNbG1VZF8zXzVyNVpfWS1zeGt5eVZnaDBqOGZvcC1wRUp0elFadjBqbDZNZmM3OElKUzA1TEJ5X3JHalZTdDdrZWx1NEhoaW5janB4ckF2dXBxVlNYYUNZMmc?oc=5",
+          "published": "Fri, 01 Jan 2027 16:35:00 GMT",
+          "source": "WBTV",
+          "competitor": "Your Super"
+        }
+      ],
+      "platform_updates": [
+        {
+          "title": "How To Update a Website: A Step-by-Step Guide (2026) - Shopify",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Lck84a1JRN01QRF9NVldRWEJXdDRVd3lNOTNYWTFPalc0ZzFvQ3B4OE5YaFRtZWZPaVVLNU5fbEhEQ2hXWmxGUHJNMHpsZFZ1OWx4bm1EOUlUUQ?oc=5",
+          "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+          "source": "Shopify",
+          "platform": "shopify"
+        },
+        {
+          "title": "AI Customer Segmentation: How It Works (2026) - Shopify",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuTmk5dmQ3SGw5ZDgyVU1MSFFDNTR5aHFCcEtLYUxPVzUxMEFzSTVqeHBxZFMtYjZCOHVIQklLR2U2Ym13cXlwYVNiSldhM2RRbXFDV2htRzluSTktQmxzMmVxRQ?oc=5",
+          "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+          "source": "Shopify",
+          "platform": "shopify"
+        },
+        {
+          "title": "International Import Shipping: 2026 Tariff Guide - Shopify",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LM1lPWnp6bHVmOXBaSXBhMTVkOVFHcEFJbE15djJLTElkQ0UyWEFodm5hU1FmeWZHU1RXR2U4eENLR0p2RDUyTVprR240ZmtwTnhHQlFVLTRfNmQ0Ym9abHFscmZta3pRaVE?oc=5",
+          "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "source": "Shopify",
+          "platform": "shopify"
+        },
+        {
+          "title": "Meta Mines Muse Conversations To Inform Facebook, Instagram Ad Delivery 12/22/2026 - MediaPost",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4RUFtdFlhXzJ1cFA4UjZnejVGOEQwUlRScmFuRjhWYzRobDEtNHlraXVhV3Z6bHBHOXZWaEVUWDJyUjFlVDk0U09OTklpQy1WeVJPWnRkSl9WS193eWJUYUtxZ20?oc=5",
+          "published": "Sat, 02 Jan 2027 08:20:46 GMT",
+          "source": "MediaPost",
+          "platform": "meta_ads"
+        },
+        {
+          "title": "Audience Network - PPC Land",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtZzg5RmNNWXVrUkRLUEZtREszNXk3NEMxNFRYVVNjT2hDVFpiMzNyY0lqTVdkRHUxdGVUY1NfS3pxWE4xSDFfSjh3?oc=5",
+          "published": "Sat, 02 Jan 2027 09:59:20 GMT",
+          "source": "PPC Land",
+          "platform": "meta_ads"
+        },
+        {
+          "title": "Meta Scam Ad Case: Discovery Opens, $2.5B Alleged Losses - shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOUZuZ0I3NE9aaWk4OHhNdno2SFVCVzd3TWdZYmhoSmNNd180dDJUbXdXVmtmeF8tVFdMTWlpNGZTSS1TekctSWMtZnVnWE1FSnp2WWwzUTAyUG5ISnRyZVhPTjN0VXYzakNNdXgwRjd4SFZudzU2cENmdnVuLTNjOFJQT3BaNTBl?oc=5",
+          "published": "Sat, 02 Jan 2027 00:50:11 GMT",
+          "source": "shattered.io",
+          "platform": "meta_ads"
+        },
+        {
+          "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 - Search Engine Journal",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjFuZUdCaUNkci1tc1FUX0JfRTZCbTZYcWI1NF9LT2RfMGFLbTVYT3ZYbXM2MlZ4LV9hLVRhZ1BRU3pfQmJYMlY5cUtiTTFpMEROeDg4VnBDODFVYU5OSUJBM3RpM0VJUE1jWWxIV2lZMVVFWjBBdEdWYWFLLXhOSDBfOU9zT29nZXctQ2E2ZVVmSHRoeG9yWXZTWHlOem51ak1RMHJR?oc=5",
+          "published": "Thu, 31 Dec 2026 15:00:01 GMT",
+          "source": "Search Engine Journal",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Google Maps Ads: How to Run Local Ads (2026) - Shopify",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQnNpNXJaai1yM1dmT3Y3Uk82WnpYQmJyX21hajJsMmYwbjBwYnFqUHQ3ZzM4dzhGYUcyQWdaOVFBX25JN1U1c1ZtdGxnLVdTeFZXWWMxci00TkE?oc=5",
+          "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "source": "Shopify",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Sitelinks - PPC Land",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HeWVBTlJrak1jX2g5Mk9raEQxS2lTZ1VfX1RKbTc4dlFXOUlmR2FYSWh4VmlkaUM0LWhnRmlPZTM?oc=5",
+          "published": "Sat, 02 Jan 2027 05:10:55 GMT",
+          "source": "PPC Land",
+          "platform": "google_ads"
+        }
+      ],
+      "ai_summary": null
+    },
+    {
+      "client": "Cropster",
+      "vertical": "SaaS B2B / Coffee Roasting Software",
+      "market": "Global",
+      "industry_news": [
+        {
+          "title": "Meet Siip, the innovative coffee app changing how we discover specialty coffee - The Manual",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsbTJyOU10SkN4cVJFT3NtdGFaZkt5SU9lM1RNeHVLVWxMM3UweFNWTVE5MFBwSUlDRkRacDJFUE5LX3N2QUZHeHBELWtQckVzTDhfMmNFU190N200Sm1zbGxTS2p5RWFE?oc=5",
+          "published": "Fri, 01 Jan 2027 21:03:30 GMT",
+          "source": "The Manual",
+          "keyword": "specialty coffee technology"
+        },
+        {
+          "title": "Laredo’s coffee scene brews up options across the city - Laredo Morning Times",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGJzTE9tZUlXcTZtQXJOMmJkbXpTblR4X2xBU0p0R3NtYnB5c3FlSlA3OWVPWm9iOWFNMGMzNVh4dkVMZTVrU184SE1lM0VQWXBsdVg1UzdmUGdYTkJrVVpXdlVjTllGbVo0WExLcFpQQjlvTEdYRjJzVHMtNmhuTnM1QWV6TEN0STA2Zy1jWkZ3MllzR0tIMUtXeXNHd3l6?oc=5",
+          "published": "Fri, 01 Jan 2027 19:54:33 GMT",
+          "source": "Laredo Morning Times",
+          "keyword": "specialty coffee technology"
+        },
+        {
+          "title": "Trufrost & Butler expands culinary lab in Bengaluru - Food & Beverage News",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNl9QTUlGLXdWRlVzNzhCU2RtYmpTV2VPcDZVWDlwR0JDU1JmaUtVTjVGcGt1NVpRSmRFTkNEalR3MlFOSVBDZVNhV3hWSjVQSmNPTDgwNWtsOWlfT2Z5czZjbEYwd253eTBVMnY0aW5nRjBNVmlPNFM0aWl3b0ZZLWg0SG53eWdIcnpuR3Fjejg5Zw?oc=5",
+          "published": "Sat, 02 Jan 2027 07:32:30 GMT",
+          "source": "Food & Beverage News",
+          "keyword": "specialty coffee technology"
+        }
+      ],
+      "competitor_news": [
+        {
+          "title": "Forecasts, Reports & Live Conditions - Snow-Forecast",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmlZdDRsZjhWQXUzOW44MC14eWpCNEV2T0tELVFXby1NUUhRTmx5dXJmSExFVlI1dUtjTHBiMG84Z1VILXVoYmdiMUFpdGVfUm1MYldCYzZRYm82Wk41dUx0ZFozb3k0RFVZS1B0SWxmbE43OGlleFVydFhtMDMxcGo0cDR6OS1pUUZRRER6eDVWTmFBdEU0V3otVnhxeVFPcng2b2xSOEp1RW12QVE?oc=5",
+          "published": "Thu, 31 Dec 2026 13:35:59 GMT",
+          "source": "Snow-Forecast",
+          "competitor": "Ikawa"
+        },
+        {
+          "title": "New Zealand: Abanyarwanda bibutse Jenoside yakorewe Abatutsi - IGIHE",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xbE9razUxTEU3WDNod0lpamxGdnhJWDJzVDlLakVUbTFIbUROZDc0M2I2MUxKNURkY0h2ZkhxSVBxZURla3FhSVZGNmJ0WVRTZWVwYU9VWjZEZThpM1ZqZGlpOXozV2VseTVsSEl6bjcySnZnUkxMUg?oc=5",
+          "published": "Fri, 01 Jan 2027 13:43:49 GMT",
+          "source": "IGIHE",
+          "competitor": "Ikawa"
+        }
+      ],
+      "platform_updates": [
+        {
+          "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 - Search Engine Journal",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjFuZUdCaUNkci1tc1FUX0JfRTZCbTZYcWI1NF9LT2RfMGFLbTVYT3ZYbXM2MlZ4LV9hLVRhZ1BRU3pfQmJYMlY5cUtiTTFpMEROeDg4VnBDODFVYU5OSUJBM3RpM0VJUE1jWWxIV2lZMVVFWjBBdEdWYWFLLXhOSDBfOU9zT29nZXctQ2E2ZVVmSHRoeG9yWXZTWHlOem51ak1RMHJR?oc=5",
+          "published": "Thu, 31 Dec 2026 15:00:01 GMT",
+          "source": "Search Engine Journal",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Google Maps Ads: How to Run Local Ads (2026) - Shopify",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQnNpNXJaai1yM1dmT3Y3Uk82WnpYQmJyX21hajJsMmYwbjBwYnFqUHQ3ZzM4dzhGYUcyQWdaOVFBX25JN1U1c1ZtdGxnLVdTeFZXWWMxci00TkE?oc=5",
+          "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "source": "Shopify",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Sitelinks - PPC Land",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HeWVBTlJrak1jX2g5Mk9raEQxS2lTZ1VfX1RKbTc4dlFXOUlmR2FYSWh4VmlkaUM0LWhnRmlPZTM?oc=5",
+          "published": "Sat, 02 Jan 2027 05:10:55 GMT",
+          "source": "PPC Land",
+          "platform": "google_ads"
+        }
+      ],
+      "ai_summary": null
+    },
+    {
+      "client": "Fuel Finance",
+      "vertical": "SaaS B2B / FP&A Platform + Fractional CFO",
+      "market": "US & Canada",
+      "industry_news": [
+        {
+          "title": "Merit Management Group - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44R1pfTTFjSV9BSUZrWERHS184MGktMW9kQ25yZ0lPS3dJb1FSbmdvdnlub0pEcm1weU1fS0t3Yi1pYnRLTHRyTHRKbnRZaEJBYm1GcA?oc=5",
+          "published": "Sat, 02 Jan 2027 00:47:54 GMT",
+          "source": "yespress.io",
+          "keyword": "fractional CFO service"
+        },
+        {
+          "title": "Behavioral Innovations Hires Russell Goin, Who Ties Good Care to Well-Supported Staff - Breaking News ABA",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMm5zOFRGbzZLN21lTmVNaDFRM1lrYzRteHUtRXd6YjFtd0JudEE3Qm51R1E1V0dhRkpiQ29HcWVVRFNXLUFUV3I4WF92SW1aMXBHczBmN3pqZ09vOUlGRmdxM1IxMlk0N2ZSNHh4RXF3aWR5UXcwZ2pTQ0Nhd2lBdWhXd1pTVm15VUtj?oc=5",
+          "published": "Fri, 01 Jan 2027 21:00:00 GMT",
+          "source": "Breaking News ABA",
+          "keyword": "fractional CFO service"
+        },
+        {
+          "title": "Mighty Digits Accounting - Outsourced startup finance - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rNFMwaHczQjRwMEp1Z1JEUl9UVnZlaUZhWWt3Y0x4UGRUTUVBd3RrZHpVODUyNVNtQ0RMRlZidFdtZTBfN3Q0amg1bWVjVGpYSHlhZV9mUQ?oc=5",
+          "published": "Fri, 01 Jan 2027 14:41:39 GMT",
+          "source": "yespress.io",
+          "keyword": "fractional CFO service"
+        },
+        {
+          "title": "Centage - Financial Planning Software - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ESUppQnVWWjJaejcxTlp2ZHAyQVZQTFZJU3hvakZ4eDlVbkNielhqcjhXTElvUHVyVEtqSkJ0bHM?oc=5",
+          "published": "Sat, 02 Jan 2027 07:14:20 GMT",
+          "source": "yespress.io",
+          "keyword": "financial planning analysis SaaS"
+        },
+        {
+          "title": "KINAXIS INC (KXSN.MX) Q2 FY2026 earnings call transcript - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1J4UEYwTHVyYmdud3h4aTduTnVJb0pzVlZRV1B0LVRzSXpsLThrTlFZWGVSNGU3anFDdkMwV1NCZDMwMDRTcm50cDM4RTZXdW54S0tkZnpXcHNDck80eXZoLVBKSTUzTGZoQmNqdVdCTC0tUjBIWkFZUlZYSC1uNG5oNXEzMjlyVzdFYTRiZGx3d1NU?oc=5",
+          "published": "Fri, 01 Jan 2027 14:57:21 GMT",
+          "source": "Yahoo Finance",
+          "keyword": "financial planning analysis SaaS"
+        }
+      ],
+      "competitor_news": [
+        {
+          "title": "Meet the rogue artists replacing missing NYC subway tiles with mosaic art - Gothamist",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEZ5SHdNcEpST0EweW9GUmN6aUM3ejg4YUlVbHVVeG1LcmlxdDlGS0cwbTRzWTE3UWY3QVRONG9IeWRqaHljNnRqaVRWYkVaVGVEemMxRkJwV2xiUjZSY2p1d3ZnYVVXZTUtRjdXcWhsb0F2SWlHT2RYSHJtSExyMk1QT2JMeUp5c1BQZ1ROR1dnVkhjbWlCUExsVENKbnpXSHc?oc=5",
+          "published": "Fri, 01 Jan 2027 17:49:00 GMT",
+          "source": "Gothamist",
+          "competitor": "Mosaic"
+        },
+        {
+          "title": "Mosaic announces first baby of 2027 - KQ2",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjcybGpPUEVXbS1aaHVkRkF5NmRXaDJfd1pUbGZFYlloT3RpM3hFelBVdjBBMGF2aFlRZzUzZXN4Nm9XMmlPTmdXc3oxUXhZQ1E0MGduZEQ4TW1VLXhrQ1A3Mlh3aFRWWFFyQnFjOEFLS3AzYlhqTFU0SmZhbWFGQmhJUENHbnZFd25DWg?oc=5",
+          "published": "Fri, 01 Jan 2027 20:40:00 GMT",
+          "source": "KQ2",
+          "competitor": "Mosaic"
+        },
+        {
+          "title": "[Video] Inside Look at Mosaic’s Advanced Crop Nutrition Portfolio - No-Till Farmer",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeU1hZGhmUFhhcFBjLWlOVkZZZzI5WndIWDZfNDdrLWZuazZIYXJXd1JMeEEyUVVja1BoWlZ1T3hYQ1hsVmY1dlg4V2txX1NEbUw3blhXaGZRQW9lb1JXZ01LNS1ndndGLXQ5SHBDYjk5NmY3dk5PUW93N3oxV3M5OEpSa0JUeV8tVVl1NWUtUjFuSmwzZUIxZGo0a2RqTlBSQ0RRY1AxWkozU28?oc=5",
+          "published": "Fri, 01 Jan 2027 14:30:00 GMT",
+          "source": "No-Till Farmer",
+          "competitor": "Mosaic"
+        }
+      ],
+      "platform_updates": [
+        {
+          "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 - Search Engine Journal",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjFuZUdCaUNkci1tc1FUX0JfRTZCbTZYcWI1NF9LT2RfMGFLbTVYT3ZYbXM2MlZ4LV9hLVRhZ1BRU3pfQmJYMlY5cUtiTTFpMEROeDg4VnBDODFVYU5OSUJBM3RpM0VJUE1jWWxIV2lZMVVFWjBBdEdWYWFLLXhOSDBfOU9zT29nZXctQ2E2ZVVmSHRoeG9yWXZTWHlOem51ak1RMHJR?oc=5",
+          "published": "Thu, 31 Dec 2026 15:00:01 GMT",
+          "source": "Search Engine Journal",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Google Maps Ads: How to Run Local Ads (2026) - Shopify",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XQnNpNXJaai1yM1dmT3Y3Uk82WnpYQmJyX21hajJsMmYwbjBwYnFqUHQ3ZzM4dzhGYUcyQWdaOVFBX25JN1U1c1ZtdGxnLVdTeFZXWWMxci00TkE?oc=5",
+          "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "source": "Shopify",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Sitelinks - PPC Land",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1HeWVBTlJrak1jX2g5Mk9raEQxS2lTZ1VfX1RKbTc4dlFXOUlmR2FYSWh4VmlkaUM0LWhnRmlPZTM?oc=5",
+          "published": "Sat, 02 Jan 2027 05:10:55 GMT",
+          "source": "PPC Land",
+          "platform": "google_ads"
+        },
+        {
+          "title": "Fall 2026 Spotlight: HubSpot just made its most foundational product release, giving teams a new way to work to get 3x better outcomes - HubSpot",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhLTV4OE9JdGpMcUw1MDZXU2NPLXR3NGpBNmltT3NuUnQtdU1CTTlSdkdSVDQ4QV85R2RtMzM0TmtQWnVaemh0VzEwRUJ0cGsxM2w1LWZmb2YtOGlvanNVZmQ5NUM?oc=5",
+          "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+          "source": "HubSpot",
+          "platform": "hubspot"
+        },
+        {
+          "title": "HubSpot Scraps Opt-Out Data Sharing Plan Days After Announcing It - CMSWire",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEhqcDdfazJLamVDYkRzM0FoNWxyOTNjUFAyM0xUSE84ellTUG1ta3hlVVZSODNvSHNQQkdoMXhrbzcxV3MwXzFaa1prV0Z0eGlNS01sQTk3NXhodDd5WFFoWDNEcFZDTTB6RWxSUjgxLXVwcDB6d0xUUHZqUUVSa1NrbS0yTFBvam5pNDVmYUV6c000cWt6dFlqWHJlWFk0WGFVY0JrZjY3OWp1MzNDc09FOFpLdw?oc=5",
+          "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+          "source": "CMSWire",
+          "platform": "hubspot"
+        },
+        {
+          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms - TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTdFVC16QXV5Yk9xNkl3M2h2YWEzRnBua0lGdl9TLTk1Zm9FY3hFcDgyaXltYUFaXzNHdW5CMjRXX3dQRGMtdUJ3QnR5MkJMdXlZb1VkUi0xU3ltZ1l0a000U0JTRmZqcWVZQ293TFdTOVFUaFo4alU2elAzN0NaYkRVUnJkazBJS0VUTjJuQzMwOS1VdVBNOWFWNXozMGtJVW93?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "source": "TechCrunch",
+          "platform": "hubspot"
+        }
+      ],
+      "ai_summary": null
+    },
+    {
+      "client": "Spirit Tea",
+      "vertical": "Premium Tea / D2C + B2B Hospitality",
+      "market": "US & Canada",
+      "industry_news": [
+        {
+          "title": "HTeaO Abruptly Closes Longview Location: What’s Behind the Texas Tea Chain’s Recent Growing Pains? - KSST Radio",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTA1ZktLUGw4SE5kRXJSd2hLRTVpVUFUN2NvSUEwdkFUREEwa1RuaFFaa2o4ampRRFlPZGxWdzRMZlV4dlUwODREQUc5YUV3ZFFmcEo3UzlLcEpRNVZnMzRXYVdnTElvb21XYlAwS1NQbFBEaklzV0pSczNMTFpHOVdHdDI5Nm5XMnl6Mmh4clZ1NXdOSkZRTlYyQTlKUnFzZTJCMGZkM0Yxb1p5ZlYxOXkxMERkbFQ4bXFRR1NwTzRFdWtzQThDMw?oc=5",
+          "published": "Fri, 01 Jan 2027 18:14:22 GMT",
+          "source": "KSST Radio",
+          "keyword": "specialty tea industry"
+        },
+        {
+          "title": "A world of tea in one cup - China Daily",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zSW5RUmFMSWxtbm92dUxfVXZWWmFSNWhsWnJCLU0tbVd6Zk1aYjhOSm5zZ25LQ3ZuOUdWa0lNMzVfNmFFRUhCZ25WSnlzY2Eyb3lObDVzVG5kUHlRaEk0TjNnWjJzdGR0OUh6U3hXV3M0bXctNHVPS1NfQW9EQQ?oc=5",
+          "published": "Fri, 01 Jan 2027 23:25:54 GMT",
+          "source": "China Daily",
+          "keyword": "loose leaf tea ecommerce"
+        }
+      ],
+      "competitor_news": [
+        {
+          "title": "CVR - Independent Advertising Agency - yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5NzhlWUdacWZrbC1NLUo2cWlNVXFXdnNXcUhzN2hRTnFIVFJWNTY0YVFKMlAtcmZqYjRn?oc=5",
+          "published": "Sat, 02 Jan 2027 10:12:03 GMT",
+          "source": "yespress.io",
+          "competitor": "Harney & Sons"
+        },
+        {
+          "title": "Hilton Yokohama Offers Rouge-Themed Strawberry Afternoon Tea - TRAICY Global",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtNzNBanFLT1I3THEwS2ppUTBwd2Q3UFNfN1dKVDl5UjlWRWRRcjQ2SEt6bXpzVXVtdHJ0bGUxVHJJZ0hKWnZyYnFkWmpNMWRaZWpudw?oc=5",
+          "published": "Fri, 01 Jan 2027 01:27:22 GMT",
+          "source": "TRAICY Global",
+          "competitor": "Harney & Sons"
+        }
+      ],
+      "platform_updates": [
+        {
+          "title": "Fall 2026 Spotlight: HubSpot just made its most foundational product release, giving teams a new way to work to get 3x better outcomes - HubSpot",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhLTV4OE9JdGpMcUw1MDZXU2NPLXR3NGpBNmltT3NuUnQtdU1CTTlSdkdSVDQ4QV85R2RtMzM0TmtQWnVaemh0VzEwRUJ0cGsxM2w1LWZmb2YtOGlvanNVZmQ5NUM?oc=5",
+          "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+          "source": "HubSpot",
+          "platform": "hubspot"
+        },
+        {
+          "title": "HubSpot Scraps Opt-Out Data Sharing Plan Days After Announcing It - CMSWire",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEhqcDdfazJLamVDYkRzM0FoNWxyOTNjUFAyM0xUSE84ellTUG1ta3hlVVZSODNvSHNQQkdoMXhrbzcxV3MwXzFaa1prV0Z0eGlNS01sQTk3NXhodDd5WFFoWDNEcFZDTTB6RWxSUjgxLXVwcDB6d0xUUHZqUUVSa1NrbS0yTFBvam5pNDVmYUV6c000cWt6dFlqWHJlWFk0WGFVY0JrZjY3OWp1MzNDc09FOFpLdw?oc=5",
+          "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+          "source": "CMSWire",
+          "platform": "hubspot"
+        },
+        {
+          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms - TechCrunch",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTdFVC16QXV5Yk9xNkl3M2h2YWEzRnBua0lGdl9TLTk1Zm9FY3hFcDgyaXltYUFaXzNHdW5CMjRXX3dQRGMtdUJ3QnR5MkJMdXlZb1VkUi0xU3ltZ1l0a000U0JTRmZqcWVZQ293TFdTOVFUaFo4alU2elAzN0NaYkRVUnJkazBJS0VUTjJuQzMwOS1VdVBNOWFWNXozMGtJVW93?oc=5",
+          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "source": "TechCrunch",
+          "platform": "hubspot"
+        }
+      ],
+      "ai_summary": null
+    }
+  ]
+}
